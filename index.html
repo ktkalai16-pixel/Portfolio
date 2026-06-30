@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional Portfolio of John Anderson - Computer Science Engineer, Software Developer specializing in Web Development, AI, and Cloud Computing.">
+  <meta name="keywords" content="John Anderson, Portfolio, Computer Science Engineer, Web Developer, AI, Cloud, Python, React, Bootstrap">
+  <meta name="author" content="John Anderson">
+  <title>John Anderson | Computer Science Engineer | Portfolio</title>
+
+  <!-- Google Fonts - Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Load font weights 300, 400, 500, 600, 700 -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS (Animate on Scroll) CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Loading Preloader -->
+  <div id="preloader">
+    <div class="spinner" role="status" aria-label="Loading page contents"></div>
+  </div>
+
+  <!-- Scroll-to-Top Button -->
+  <button type="button" class="btn btn-primary" id="btn-back-to-top" aria-label="Back to Top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ==========================================
+       NAVIGATION BAR SECTION
+       ========================================== -->
+  <nav class="navbar navbar-expand-lg navbar-custom glass-panel">
+    <div class="container">
+      <a class="navbar-brand" href="#home">John<span>.</span>A</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon d-flex align-items-center justify-content-center">
+          <i class="fas fa-bars"></i>
+        </span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#certificates">Certificates</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#workshops">Workshops</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-3">
+            <!-- Theme Toggle Switch -->
+            <div class="theme-switch-wrapper">
+              <label class="theme-switch" for="theme-toggle">
+                <input type="checkbox" id="theme-toggle" aria-label="Dark/Light Mode Toggle" />
+                <span class="slider round">
+                  <i class="fas fa-sun" aria-hidden="true"></i>
+                  <i class="fas fa-moon" aria-hidden="true"></i>
+                </span>
+              </label>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section id="home" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Text Intro Column -->
+        <div class="col-lg-7 text-start" data-aos="fade-right">
+          <p class="hero-subtitle">Welcome to my Space</p>
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-primary">John Anderson</span><br>
+            <span id="typing-element" class="hero-typed" data-words='["Computer Science Engineer", "Full Stack Developer", "AI Practitioner", "Problem Solver"]' data-wait="2000"></span>
+          </h1>
+          <p class="hero-desc">
+            Passionate software developer specializing in web development, AI, cloud computing, and problem solving. I enjoy building modern applications that create meaningful user experiences.
+          </p>
+          <div class="hero-buttons d-flex flex-wrap gap-3">
+            <a href="resume/resume.pdf" class="btn btn-custom btn-custom-primary" download>
+              <i class="fas fa-file-download" aria-hidden="true"></i> Download Resume
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline">
+              <i class="fab fa-github" aria-hidden="true"></i> GitHub
+            </a>
+            <a href="#contact" class="btn btn-custom btn-custom-outline">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Contact Me
+            </a>
+          </div>
+        </div>
+        <!-- Profile Image Column -->
+        <div class="col-lg-5 text-center" data-aos="fade-left">
+          <div class="hero-img-container">
+            <div class="hero-img-border" aria-hidden="true"></div>
+            <div class="hero-img-wrapper">
+              <img src="images/profile.png" alt="John Anderson portrait" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       STATS SECTION (Counter animations)
+       ========================================== -->
+  <section class="stats-section bg-light-section">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Projects completed -->
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+          <div class="stat-box glass-card">
+            <div class="stat-number" data-target="15">0</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+        </div>
+        <!-- Certificates -->
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="200">
+          <div class="stat-box glass-card">
+            <div class="stat-number" data-target="8">0</div>
+            <div class="stat-label">Certificates Earned</div>
+          </div>
+        </div>
+        <!-- Workshops -->
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="300">
+          <div class="stat-box glass-card">
+            <div class="stat-number" data-target="5">0</div>
+            <div class="stat-label">Workshops Attended</div>
+          </div>
+        </div>
+        <!-- Coding Hours -->
+        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="400">
+          <div class="stat-box glass-card">
+            <div class="stat-number" data-target="1200">0</div>
+            <div class="stat-label">Coding Hours</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SKILLS SECTION
+       ========================================== -->
+  <section id="skills" class="section-padding">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>My Skills</h2>
+        <p class="text-secondary max-w-600 mx-auto">Demonstrated competence across technologies, frameworks, and modern developer tools.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Programming Languages -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-category-card glass-card">
+            <h3 class="skill-category-title">
+              <i class="fas fa-code" aria-hidden="true"></i> Languages
+            </h3>
+            <div class="skill-list">
+              <span class="skill-badge">C</span>
+              <span class="skill-badge">C++</span>
+              <span class="skill-badge">Python</span>
+              <span class="skill-badge">Java</span>
+              <span class="skill-badge">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frontend Frameworks -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-category-card glass-card">
+            <h3 class="skill-category-title">
+              <i class="fas fa-laptop-code" aria-hidden="true"></i> Frontend
+            </h3>
+            <div class="skill-list">
+              <span class="skill-badge">HTML5</span>
+              <span class="skill-badge">CSS3</span>
+              <span class="skill-badge">Bootstrap 5</span>
+              <span class="skill-badge">React</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend Frameworks -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-category-card glass-card">
+            <h3 class="skill-category-title">
+              <i class="fas fa-server" aria-hidden="true"></i> Backend
+            </h3>
+            <div class="skill-list">
+              <span class="skill-badge">Node.js</span>
+              <span class="skill-badge">Express</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Database Systems -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="skill-category-card glass-card">
+            <h3 class="skill-category-title">
+              <i class="fas fa-database" aria-hidden="true"></i> Databases
+            </h3>
+            <div class="skill-list">
+              <span class="skill-badge">MySQL</span>
+              <span class="skill-badge">MongoDB</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Development Tools -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+          <div class="skill-category-card glass-card">
+            <h3 class="skill-category-title">
+              <i class="fas fa-tools" aria-hidden="true"></i> Tools
+            </h3>
+            <div class="skill-list">
+              <span class="skill-badge">Git</span>
+              <span class="skill-badge">GitHub</span>
+              <span class="skill-badge">VS Code</span>
+              <span class="skill-badge">Figma</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cloud & DevOps -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+          <div class="skill-category-card glass-card">
+            <h3 class="skill-category-title">
+              <i class="fas fa-cloud" aria-hidden="true"></i> Cloud
+            </h3>
+            <div class="skill-list">
+              <span class="skill-badge">AWS</span>
+              <span class="skill-badge">Firebase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PROJECTS SECTION
+       ========================================== -->
+  <section id="projects" class="section-padding bg-light-section">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>Featured Projects</h2>
+        <p class="text-secondary max-w-600 mx-auto">Explore some of my engineering work across full stack, computer vision, and client applications.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Project 1: Student Management System -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card glass-card">
+            <div class="project-img-wrapper">
+              <img src="images/project-student.png" alt="Student Management System" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">MySQL</span>
+              </div>
+              <h3 class="project-title">Student Management System</h3>
+              <p class="project-desc">
+                Manage student records with full CRUD functionality. Features high-performance search queries, user role authentication, and automated report generation modules.
+              </p>
+              <div class="project-links mt-auto">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-primary project-link-btn">
+                  <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Demo
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline project-link-btn">
+                  <i class="fab fa-github" aria-hidden="true"></i> Code Base
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Smart Attendance System -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-card glass-card">
+            <div class="project-img-wrapper">
+              <img src="images/project-attendance.png" alt="Smart Attendance System" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">OpenCV</span>
+              </div>
+              <h3 class="project-title">Smart Attendance System</h3>
+              <p class="project-desc">
+                A modern face recognition attendance system tracking entries/exits in real-time. Employs deep network feature matching to achieve 98.4% accuracy under varying ambient light conditions.
+              </p>
+              <div class="project-links mt-auto">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-primary project-link-btn">
+                  <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Demo
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline project-link-btn">
+                  <i class="fab fa-github" aria-hidden="true"></i> Code Base
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: E-commerce Website -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-card glass-card">
+            <div class="project-img-wrapper">
+              <img src="images/project-ecommerce.png" alt="E-commerce Website" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node</span>
+                <span class="tech-tag">MongoDB</span>
+              </div>
+              <h3 class="project-title">E-commerce Website</h3>
+              <p class="project-desc">
+                A modern shopping platform with payment integration. Provides seamless state updates, dynamic filtering, user dashboards, and a robust Stripe payment API connection.
+              </p>
+              <div class="project-links mt-auto">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-primary project-link-btn">
+                  <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Demo
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline project-link-btn">
+                  <i class="fab fa-github" aria-hidden="true"></i> Code Base
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Portfolio Website -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="project-card glass-card">
+            <div class="project-img-wrapper">
+              <img src="images/project-portfolio.png" alt="Portfolio Website" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-tech">
+                <span class="tech-tag">Bootstrap</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <h3 class="project-title">Personal Portfolio</h3>
+              <p class="project-desc">
+                This responsive personal portfolio presenting professional achievements. Features dark mode persistence, smooth typing animation transitions, and light glassmorphism.
+              </p>
+              <div class="project-links mt-auto">
+                <a href="#home" class="btn btn-custom btn-custom-primary project-link-btn">
+                  <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Demo
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline project-link-btn">
+                  <i class="fab fa-github" aria-hidden="true"></i> Code Base
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CERTIFICATES SECTION
+       ========================================== -->
+  <section id="certificates" class="section-padding">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>Certificates & Credentials</h2>
+        <p class="text-secondary max-w-600 mx-auto">Key professional courses completed to expand technical knowledge base.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Certificate 1: SAIL Internship -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="certificate-card glass-card h-100 d-flex flex-column" style="overflow: hidden; padding: 0;">
+            <div class="project-img-wrapper" style="height: 160px;">
+              <img src="certificates/Internship-SAIL.jpeg" alt="Internship - SAIL Certificate" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="project-content p-3 d-flex flex-column flex-grow-1 justify-content-between">
+              <div>
+                <h3 class="cert-title" style="font-size: 1.1rem; margin-top: 5px;">Internship - SAIL</h3>
+                <p class="cert-issuer" style="font-size: 0.85rem; margin-bottom: 5px;">Steel Authority of India Ltd.</p>
+                <p class="cert-date" style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 15px;">Issued: 2025</p>
+              </div>
+              <a href="certificates/Internship-SAIL.jpeg" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline w-100 justify-content-center" style="padding: 8px 12px; font-size: 0.85rem; border-radius: 20px;">
+                <i class="fas fa-certificate" aria-hidden="true"></i> View Certificate
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificate 2: NASSCOM Data Processing -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="certificate-card glass-card h-100 d-flex flex-column" style="overflow: hidden; padding: 0;">
+            <div class="project-img-wrapper d-flex align-items-center justify-content-center" style="height: 160px; background: linear-gradient(135deg, #fee2e2 0%, #fca5a5 100%);">
+              <i class="fas fa-file-pdf text-danger" style="font-size: 3.5rem;" aria-hidden="true"></i>
+            </div>
+            <div class="project-content p-3 d-flex flex-column flex-grow-1 justify-content-between">
+              <div>
+                <h3 class="cert-title" style="font-size: 1.1rem; margin-top: 5px;">Data Processing</h3>
+                <p class="cert-issuer" style="font-size: 0.85rem; margin-bottom: 5px;">Issued by NASSCOM</p>
+                <p class="cert-date" style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 15px;">Issued: 2026</p>
+              </div>
+              <a href="certificates/NASSCOM/Data-Processing-and-Visualisation.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline w-100 justify-content-center" style="padding: 8px 12px; font-size: 0.85rem; border-radius: 20px;">
+                <i class="fas fa-file-pdf" aria-hidden="true"></i> View PDF
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificate 3: NASSCOM Digital 101 -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="certificate-card glass-card h-100 d-flex flex-column" style="overflow: hidden; padding: 0;">
+            <div class="project-img-wrapper" style="height: 160px;">
+              <img src="certificates/NASSCOM/Digital-101.png" alt="Digital 101 Certificate" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="project-content p-3 d-flex flex-column flex-grow-1 justify-content-between">
+              <div>
+                <h3 class="cert-title" style="font-size: 1.1rem; margin-top: 5px;">Digital 101 Course</h3>
+                <p class="cert-issuer" style="font-size: 0.85rem; margin-bottom: 5px;">Issued by NASSCOM</p>
+                <p class="cert-date" style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 15px;">Issued: 2026</p>
+              </div>
+              <a href="certificates/NASSCOM/Digital-101.png" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline w-100 justify-content-center" style="padding: 8px 12px; font-size: 0.85rem; border-radius: 20px;">
+                <i class="fas fa-certificate" aria-hidden="true"></i> View Certificate
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificate 4: Electrothon Hackathon -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="certificate-card glass-card h-100 d-flex flex-column" style="overflow: hidden; padding: 0;">
+            <div class="project-img-wrapper" style="height: 160px;">
+              <img src="certificates/Electrothon.jpeg" alt="Electrothon Hackathon Certificate" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="project-content p-3 d-flex flex-column flex-grow-1 justify-content-between">
+              <div>
+                <h3 class="cert-title" style="font-size: 1.1rem; margin-top: 5px;">Electrothon Hackathon</h3>
+                <p class="cert-issuer" style="font-size: 0.85rem; margin-bottom: 5px;">Electrothon Committee</p>
+                <p class="cert-date" style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 15px;">Issued: 2025</p>
+              </div>
+              <a href="certificates/Electrothon.jpeg" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline w-100 justify-content-center" style="padding: 8px 12px; font-size: 0.85rem; border-radius: 20px;">
+                <i class="fas fa-certificate" aria-hidden="true"></i> View Certificate
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificate 5: Organizer Fractals & I'venor -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="500">
+          <div class="certificate-card glass-card h-100 d-flex flex-column" style="overflow: hidden; padding: 0;">
+            <div class="project-img-wrapper" style="height: 160px;">
+              <img src="certificates/Organizer/Fractals-and-Ivenor.jpeg" alt="Fractals & Ivenor Organizer Certificate" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="project-content p-3 d-flex flex-column flex-grow-1 justify-content-between">
+              <div>
+                <h3 class="cert-title" style="font-size: 1.1rem; margin-top: 5px;">Fractals & I'venor Organizer</h3>
+                <p class="cert-issuer" style="font-size: 0.85rem; margin-bottom: 5px;">Event Organizing Committee</p>
+                <p class="cert-date" style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 15px;">Issued: 2025</p>
+              </div>
+              <a href="certificates/Organizer/Fractals-and-Ivenor.jpeg" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline w-100 justify-content-center" style="padding: 8px 12px; font-size: 0.85rem; border-radius: 20px;">
+                <i class="fas fa-certificate" aria-hidden="true"></i> View Certificate
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificate 6: Enthu EdTech -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="600">
+          <div class="certificate-card glass-card h-100 d-flex flex-column" style="overflow: hidden; padding: 0;">
+            <div class="project-img-wrapper" style="height: 160px;">
+              <img src="certificates/Enthu-EdTech.jpeg" alt="Enthu EdTech Training Certificate" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="project-content p-3 d-flex flex-column flex-grow-1 justify-content-between">
+              <div>
+                <h3 class="cert-title" style="font-size: 1.1rem; margin-top: 5px;">Enthu EdTech Training</h3>
+                <p class="cert-issuer" style="font-size: 0.85rem; margin-bottom: 5px;">Enthu EdTech</p>
+                <p class="cert-date" style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 15px;">Issued: 2025</p>
+              </div>
+              <a href="certificates/Enthu-EdTech.jpeg" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline w-100 justify-content-center" style="padding: 8px 12px; font-size: 0.85rem; border-radius: 20px;">
+                <i class="fas fa-certificate" aria-hidden="true"></i> View Certificate
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificate 7: Sunshiv Technologies -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="700">
+          <div class="certificate-card glass-card h-100 d-flex flex-column" style="overflow: hidden; padding: 0;">
+            <div class="project-img-wrapper" style="height: 160px;">
+              <img src="certificates/Sunshiv.jpeg" alt="Sunshiv Technologies Certificate" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="project-content p-3 d-flex flex-column flex-grow-1 justify-content-between">
+              <div>
+                <h3 class="cert-title" style="font-size: 1.1rem; margin-top: 5px;">Sunshiv Technologies</h3>
+                <p class="cert-issuer" style="font-size: 0.85rem; margin-bottom: 5px;">Sunshiv Tech</p>
+                <p class="cert-date" style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 15px;">Issued: 2025</p>
+              </div>
+              <a href="certificates/Sunshiv.jpeg" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline w-100 justify-content-center" style="padding: 8px 12px; font-size: 0.85rem; border-radius: 20px;">
+                <i class="fas fa-certificate" aria-hidden="true"></i> View Certificate
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificate 8: Annual Day -->
+        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="800">
+          <div class="certificate-card glass-card h-100 d-flex flex-column" style="overflow: hidden; padding: 0;">
+            <div class="project-img-wrapper" style="height: 160px;">
+              <img src="certificates/Annual-day.jpeg" alt="Annual Day Recognition Certificate" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="project-content p-3 d-flex flex-column flex-grow-1 justify-content-between">
+              <div>
+                <h3 class="cert-title" style="font-size: 1.1rem; margin-top: 5px;">Annual Day Recognition</h3>
+                <p class="cert-issuer" style="font-size: 0.85rem; margin-bottom: 5px;">College Committee</p>
+                <p class="cert-date" style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 15px;">Issued: 2025</p>
+              </div>
+              <a href="certificates/Annual-day.jpeg" target="_blank" rel="noopener noreferrer" class="btn btn-custom btn-custom-outline w-100 justify-content-center" style="padding: 8px 12px; font-size: 0.85rem; border-radius: 20px;">
+                <i class="fas fa-certificate" aria-hidden="true"></i> View Certificate
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       WORKSHOPS SECTION
+       ========================================== -->
+  <section id="workshops" class="section-padding bg-light-section">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>Workshops & Bootcamps</h2>
+        <p class="text-secondary max-w-600 mx-auto">Active participation in technical learning bootcamps and intensive short-term courses.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Workshop 1 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="workshop-card glass-card">
+            <div class="workshop-meta">
+              <span><i class="far fa-calendar-alt" aria-hidden="true"></i> 2 Days</span>
+              <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> IISc Campus</span>
+            </div>
+            <h3 class="workshop-title">AI & Machine Learning</h3>
+            <p class="workshop-org">Organizer: AI Research Lab</p>
+            <p class="workshop-desc text-secondary">
+              Hands-on training session covering basics of neural networks, convolution architectures, model optimization, and reinforcement learning.
+            </p>
+          </div>
+        </div>
+
+        <!-- Workshop 2 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="workshop-card glass-card">
+            <div class="workshop-meta">
+              <span><i class="far fa-calendar-alt" aria-hidden="true"></i> 3 Days</span>
+              <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Tech Hub</span>
+            </div>
+            <h3 class="workshop-title">Internet of Things (IoT)</h3>
+            <p class="workshop-org">Organizer: Tech Innovation Club</p>
+            <p class="workshop-desc text-secondary">
+              Building sensor nodes connected to Firebase/AWS Cloud using Arduino Microcontrollers and Raspberry Pi endpoints.
+            </p>
+          </div>
+        </div>
+
+        <!-- Workshop 3 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="workshop-card glass-card">
+            <div class="workshop-meta">
+              <span><i class="far fa-calendar-alt" aria-hidden="true"></i> 5 Days</span>
+              <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Online Hub</span>
+            </div>
+            <h3 class="workshop-title">Full Stack Development</h3>
+            <p class="workshop-org">Organizer: Code Academics</p>
+            <p class="workshop-desc text-secondary">
+              Immersive coding sprint covering frontend routing, RESTful API design patterns, security middleware, and cloud database integration.
+            </p>
+          </div>
+        </div>
+
+        <!-- Workshop 4 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="workshop-card glass-card">
+            <div class="workshop-meta">
+              <span><i class="far fa-calendar-alt" aria-hidden="true"></i> 1 Day</span>
+              <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Cyber Hub</span>
+            </div>
+            <h3 class="workshop-title">Cyber Security Awareness</h3>
+            <p class="workshop-org">Organizer: SecureNet Labs</p>
+            <p class="workshop-desc text-secondary">
+              Investigating network penetration points, ethical capture-the-flag exercises, authentication protocols, and cryptography basics.
+            </p>
+          </div>
+        </div>
+
+        <!-- Workshop 5 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+          <div class="workshop-card glass-card">
+            <div class="workshop-meta">
+              <span><i class="far fa-calendar-alt" aria-hidden="true"></i> 2 Days</span>
+              <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Design Labs</span>
+            </div>
+            <h3 class="workshop-title">UI/UX Design Workshop</h3>
+            <p class="workshop-org">Organizer: Creative Labs</p>
+            <p class="workshop-desc text-secondary">
+              Creating user journeys, low-fidelity wireframes, interactive prototyping layouts, and modern accessibility testing standards in Figma.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>Contact Me</h2>
+        <p class="text-secondary max-w-600 mx-auto">Get in touch to collaborate on projects, discuss job openings, or just say hello.</p>
+      </div>
+
+      <div class="row g-4 align-items-stretch">
+        <!-- Contact Information Block -->
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="contact-info-card glass-card">
+            <h3 class="mb-4">Get in Touch</h3>
+            
+            <!-- Email Item -->
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Email</h5>
+                <a href="mailto:johnanderson@gmail.com">johnanderson@gmail.com</a>
+              </div>
+            </div>
+
+            <!-- Phone Item -->
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Phone</h5>
+                <a href="tel:+919876543210">+91 9876543210</a>
+              </div>
+            </div>
+
+            <!-- Location Item -->
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Location</h5>
+                <p>Bangalore, India</p>
+              </div>
+            </div>
+
+            <!-- Social Links block -->
+            <div class="contact-socials text-start">
+              <h5>Follow Me</h5>
+              <div class="d-flex mt-3">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="GitHub Profile">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn Profile">
+                  <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Twitter Profile">
+                  <i class="fab fa-twitter" aria-hidden="true"></i>
+                </a>
+                <a href="mailto:johnanderson@gmail.com" class="social-circle" aria-label="Send Email">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Embed Map Placeholder -->
+            <div class="map-container">
+              <!-- Stylized Google maps iframe representation -->
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m12!1m3!1d3887.9717775988583!2d77.58781467475148!3d12.973685987341812!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d3887.97!2d12.9736!3d77.5878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                width="100%" 
+                height="220" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade" 
+                title="Google Map location of Bangalore, India">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form Block -->
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="contact-form-card glass-card">
+            <h3 class="mb-4">Send a Message</h3>
+            <form id="contactForm" novalidate>
+              
+              <!-- Name Input -->
+              <div class="form-group">
+                <label for="name" class="form-label font-weight-bold">Your Name</label>
+                <input type="text" class="form-control form-control-custom" id="name" placeholder="Enter your name" required>
+                <div class="invalid-feedback-custom" id="name-error" aria-live="polite"></div>
+              </div>
+
+              <!-- Email Input -->
+              <div class="form-group">
+                <label for="email" class="form-label font-weight-bold">Your Email</label>
+                <input type="email" class="form-control form-control-custom" id="email" placeholder="Enter your email" required>
+                <div class="invalid-feedback-custom" id="email-error" aria-live="polite"></div>
+              </div>
+
+              <!-- Subject Input -->
+              <div class="form-group">
+                <label for="subject" class="form-label font-weight-bold">Subject</label>
+                <input type="text" class="form-control form-control-custom" id="subject" placeholder="Enter subject" required>
+                <div class="invalid-feedback-custom" id="subject-error" aria-live="polite"></div>
+              </div>
+
+              <!-- Message Input -->
+              <div class="form-group">
+                <label for="message" class="form-label font-weight-bold">Message</label>
+                <textarea class="form-control form-control-custom" id="message" placeholder="Write your message here..." required></textarea>
+                <div class="invalid-feedback-custom" id="message-error" aria-live="polite"></div>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-custom btn-custom-primary w-100 justify-content-center">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i> Submit Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SUCCESS MODAL
+       ========================================== -->
+  <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-panel" style="border-radius: var(--border-radius-lg); overflow: hidden;">
+        <div class="modal-header border-0 text-end">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center p-5">
+          <div class="mb-4 text-success" style="font-size: 4rem;">
+            <i class="far fa-check-circle" aria-hidden="true"></i>
+          </div>
+          <h4 class="modal-title mb-2" id="successModalLabel">Message Sent!</h4>
+          <p class="text-secondary mb-4">Thank you for reaching out, John will get back to you shortly.</p>
+          <button type="button" class="btn btn-custom btn-custom-primary" data-bs-dismiss="modal">Okay, close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer>
+    <div class="container text-center">
+      <!-- Footer Social Icons -->
+      <div class="footer-socials">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="GitHub Profile">
+          <i class="fab fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn Profile">
+          <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Twitter Profile">
+          <i class="fab fa-twitter" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:johnanderson@gmail.com" class="social-circle" aria-label="Send Email">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+        </a>
+      </div>
+      <p class="footer-text mb-0">&copy; 2026 John Anderson. All Rights Reserved.</p>
+      <p class="footer-text mt-1" style="font-size: 0.85rem; opacity: 0.85;">
+        Designed with <i class="fas fa-heart text-danger" aria-hidden="true"></i> using HTML CSS JavaScript &amp; Bootstrap 5
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- AOS (Animate on Scroll) JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Custom JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
